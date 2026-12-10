@@ -2,8 +2,8 @@
 
 (Xem `../VI_DU_NHAT_KY.md` để biết mức chi tiết mong đợi.)
 
-- Họ tên: ...
-- Lớp: ...
+- Họ tên: Nguyễn Tiến Lộc
+- Lớp: ENG_CNTT2
 - Chế độ đã dùng trong Antigravity (Fast hay Planning): Agent (Antigravity)
 - Cài đặt hỏi trước đã bật: Có (duyệt lệnh terminal và thay đổi tệp)
 - Ngày làm: 10/12/2026
